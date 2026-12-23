@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 本仓库只发布成品，压缩包与二进制不进 Git
+*.zip
+*.7z
+*.exe
+release/
